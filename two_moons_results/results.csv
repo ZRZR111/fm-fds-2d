@@ -1,0 +1,4 @@
+﻿candidates_per_step,dataset,divergence_vjp_calls_per_batch,method,mmd_rbf,seed,solver_steps,support_coverage,training_steps,velocity_evaluations_per_sample,wall_clock_seconds
+0,two_moons,0,Euler,0.001723,42,50,0.88623,3000,50,0.1035
+4,two_moons,100,FDS (M=4),0.260718,42,50,0.01416,3000,250,1.0249
+0,two_moons,0,Euler (matched velocity forwards),0.001755,42,250,0.880859,3000,250,0.5262

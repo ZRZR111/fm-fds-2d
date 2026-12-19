@@ -1,0 +1,8 @@
+﻿candidates_per_step,dataset,divergence_vjp_calls_per_batch,method,mmd_rbf,modes_covered,seed,sigma_max,solver_steps,support_coverage,t_trunc,training_steps,velocity_evaluations_per_sample,wall_clock_seconds
+0,8gaussians,0,Euler,0.000412,8,42,0.0,50,0.888184,0.0,3000,50,0.081
+4,8gaussians,50,"FDS (M=4, sigma=0.01, T=0.5)",0.000557,8,42,0.01,50,0.762695,0.5,3000,150,0.4401
+0,8gaussians,0,"Euler (matched forwards, T=0.5)",0.000381,8,42,0.0,150,0.887695,0.5,3000,150,0.2417
+4,8gaussians,100,"FDS (M=4, sigma=0.01, T=1)",0.000511,8,42,0.01,50,0.705566,1.0,3000,250,0.7975
+0,8gaussians,0,"Euler (matched forwards, T=1)",0.000376,8,42,0.0,250,0.885742,1.0,3000,250,0.4052
+4,8gaussians,50,"FDS (M=4, sigma=0.15, T=0.5)",0.009443,8,42,0.15,50,0.359375,0.5,3000,150,0.446
+4,8gaussians,100,"FDS (M=4, sigma=0.15, T=1)",0.005268,8,42,0.15,50,0.30127,1.0,3000,250,0.8294
